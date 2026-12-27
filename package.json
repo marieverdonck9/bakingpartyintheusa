@@ -1,0 +1,35 @@
+{
+  "name": "baking-party-usa",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.4",
+  "scripts": {
+    "dev": "bun --bun astro dev",
+    "build": "bun --bun astro build",
+    "preview": "bun --bun astro preview",
+    "typecheck": "bun --bun astro check",
+    "lint": "bun --bun astro sync && bun --bun eslint . && bun --bun prettier --check .",
+    "format": "bun --bun prettier --write .",
+    "test": "bun test",
+    "check": "bun run lint && bun run typecheck && bun run test && bun run build"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.1",
+    "@fontsource-variable/figtree": "^6.0.0",
+    "astro": "^7.5.3"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/bun": "^1.5.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0"
+  },
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0"
+  }
+}

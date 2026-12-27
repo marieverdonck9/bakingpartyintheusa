@@ -1,0 +1,32 @@
+---
+import { Image } from "astro:assets";
+import logo from "../assets/logo.png";
+
+interface Props {
+  alt: string;
+  sizes: string;
+  priority?: boolean;
+}
+
+const { alt, sizes, priority = false } = Astro.props;
+---
+
+<div class="logo">
+  <Image
+    src={logo}
+    alt={alt}
+    widths={[96, 160, 320, 640]}
+    sizes={sizes}
+    priority={priority}
+  />
+</div>
+
+<style>
+  .logo {
+    view-transition-name: logo;
+  }
+
+  img {
+    width: 100%;
+  }
+</style>

@@ -1,0 +1,24 @@
+---
+import Page from "../layouts/Page.astro";
+import { joinBase } from "../lib/urls";
+---
+
+<Page title="Page not found">
+  <h1>This page is not here</h1>
+  <p>The recipe may have moved.</p>
+  <a class="button" href={joinBase(import.meta.env.BASE_URL, "")}>
+    See all recipes
+  </a>
+</Page>
+
+<style>
+  h1 {
+    margin-top: 64px;
+    font-size: 2.25rem;
+  }
+
+  p {
+    margin-block: 8px 24px;
+    color: var(--muted);
+  }
+</style>

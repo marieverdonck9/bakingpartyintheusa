@@ -1,0 +1,129 @@
+{
+  "title": "Raspberry Cream Cheese Crumble Buns",
+  "description": "Inspired by Munchies by Mallory.",
+  "category": "buns",
+  "date": "2026-09-13",
+  "makes": { "count": 6, "name": "bun", "plural": "buns" },
+  "time": { "prep": 20, "rest": 90, "bake": 20 },
+  "ingredients": [
+    {
+      "title": "Dough",
+      "items": [
+        {
+          "name": "Unsalted butter - softened",
+          "us": { "amount": 3, "unit": "tbsp" },
+          "metric": { "amount": 43, "unit": "g" }
+        },
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 0.25, "unit": "cup" },
+          "metric": { "amount": 50, "unit": "g" }
+        },
+        {
+          "name": "Whole milk",
+          "us": { "amount": 0.75, "unit": "cup" },
+          "metric": { "amount": 180, "unit": "ml" }
+        },
+        { "name": "Egg", "plural": "Eggs", "count": 1 },
+        {
+          "name": "AP or Bread flour",
+          "us": { "amount": 2.5, "unit": "cup" },
+          "metric": { "amount": 300, "unit": "g" }
+        },
+        {
+          "name": "Dry yeast",
+          "us": { "amount": 2, "unit": "tsp" },
+          "metric": { "amount": 6.2, "unit": "g" }
+        },
+        {
+          "name": "Salt",
+          "us": { "amount": 1, "unit": "tsp" },
+          "metric": { "amount": 6, "unit": "g" }
+        }
+      ]
+    },
+    {
+      "title": "Cream Cheese Filling",
+      "items": [
+        {
+          "name": "Cream cheese - Room temperature!",
+          "us": { "amount": 8, "unit": "oz" },
+          "metric": { "amount": 227, "unit": "g" }
+        },
+        {
+          "name": "Heavy cream",
+          "us": { "amount": 2, "unit": "tbsp" },
+          "metric": { "amount": 30, "unit": "g" }
+        },
+        {
+          "name": "Powdered sugar",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 60, "unit": "g" }
+        },
+        {
+          "name": "Vanilla extract (optional)",
+          "us": { "amount": 1, "unit": "tsp" }
+        }
+      ]
+    },
+    {
+      "title": "Crumble Topping",
+      "items": [
+        {
+          "name": "Unsalted butter",
+          "us": { "amount": 3, "unit": "tbsp" },
+          "metric": { "amount": 43, "unit": "g" }
+        },
+        {
+          "name": "AP Flour",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 60, "unit": "g" }
+        },
+        {
+          "name": "Light brown sugar",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 110, "unit": "g" }
+        },
+        { "name": "Cinnamon", "us": { "amount": 1, "unit": "tsp" } }
+      ]
+    },
+    {
+      "title": "Raspberry jam",
+      "items": [
+        {
+          "name": "Raspberries (Fresh or Frozen)",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 130, "unit": "g" }
+        },
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 0.333, "unit": "cup" },
+          "metric": { "amount": 65, "unit": "g" }
+        },
+        { "name": "Lemon Juice", "us": { "amount": 0.75, "unit": "tbsp" } }
+      ]
+    },
+    {
+      "title": "Egg Wash",
+      "items": [{ "name": "Egg", "plural": "Eggs", "count": 1 }]
+    }
+  ],
+  "steps": [
+    "Prepare the dough: In a large bowl, combine the sugar, egg, milk, and yeast. Add the flour and salt, then knead for about 5 minutes. Gradually add the softened butter, a little at a time, making sure each addition is fully incorporated before adding more. Once all the butter has been added, knead for another 5 minutes, until the dough is smooth and elastic. Transfer to a greased bowl, cover, and let rise for 1–2 hours, or until doubled in size. Keep the dough covered to prevent it from drying out, which can interfere with rising.",
+    "Prepare the raspberry jam: Place the raspberries in a saucepan over medium heat. After 2–3 minutes, add the sugar and lemon juice and stir well. Let simmer for another 5 minutes, stirring occasionally. Remove from the heat and allow to cool to room temperature.",
+    "Prepare the cream cheese filling: Make sure the cream cheese is at room temperature before starting, as cold cream cheese can result in a grainy filling. Beat the cream cheese until smooth, then add the vanilla and heavy cream and mix until combined. Gradually add the powdered sugar and continue mixing until light and fluffy. Refrigerate for at least 30 minutes before using. A well-chilled filling will be less likely to run out during baking.",
+    "Preheat the oven to 375°F (190°C) and line a baking sheet with parchment paper.",
+    "Shape the buns: Gently punch down the risen dough to release excess air and divide it into 6 equal portions. Shape each portion into a slightly flattened ball and arrange on the prepared baking sheet, leaving enough space between the buns. Beat the egg and brush each bun with egg wash. Using the bottom of a cup or measuring cup, press a deep well into the center of each bun. If the dough springs back, press down a few more times. Make sure the wells are deep enough to hold the filling without it spilling over.",
+    "Fill the buns: Spoon the chilled cream cheese filling into each well, then add a small amount of raspberry jam on top. Optionally, add a few fresh raspberries.",
+    "Prepare the crumble: In a small bowl, mix the melted butter, flour, brown sugar, and cinnamon until crumbly. Sprinkle generously over the filled buns.",
+    "Bake for 20–25 minutes, or until the buns are puffed and golden and the cream cheese filling is just set. Allow to cool for at least 10 minutes before serving. Optionally, dust with powdered sugar for a finishing touch."
+  ],
+  "notes": [
+    "You can easily make these buns with other types of berries, such as blueberries or strawberries.",
+    "Store the Buns: in an airtight container for up to 1 day (on the counter) or up to 4 days (in the fridge). Reheat in the microwave for 15–20 seconds with a damp paper towel on top or in the oven at 300°F (150°C) for 10 minutes."
+  ],
+  "source": {
+    "name": "Munchies by Mallory",
+    "url": "https://munchiesbymallory.com/"
+  }
+}
