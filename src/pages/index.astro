@@ -1,0 +1,79 @@
+---
+import Logo from "../components/Logo.astro";
+import RecipeCard from "../components/RecipeCard.astro";
+import RecipeFilter from "../components/RecipeFilter.astro";
+import Page from "../layouts/Page.astro";
+import { uniqueCategories } from "../lib/categories";
+import { getRecipes, getSite } from "../lib/content";
+
+const site = await getSite();
+const recipes = await getRecipes();
+const categories = uniqueCategories(recipes.map(({ data }) => data.category));
+---
+
+<Page headerLogo={false}>
+  <div class="hero">
+    <h1>{site.tagline}</h1>
+    <div class="badge">
+      <Logo
+        alt={`${site.title} logo`}
+        sizes="(min-width: 720px) 320px, 160px"
+        priority
+      />
+    </div>
+  </div>
+  <RecipeFilter categories={categories} />
+  <ul class="grid">
+    {recipes.map((recipe, index) => (
+      <RecipeCard recipe={recipe} priority={index === 0} />
+    ))}
+  </ul>
+  <p class="empty" data-empty role="status" hidden>
+    No recipes found. Try another word or category.
+  </p>
+</Page>
+
+<style>
+  .hero {
+    display: grid;
+    gap: 24px;
+    margin-block: 16px 32px;
+  }
+
+  .badge {
+    order: -1;
+    width: 160px;
+  }
+
+  h1 {
+    max-width: 18ch;
+    font-size: clamp(2.25rem, 6vw, 4rem);
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+    gap: 40px 32px;
+  }
+
+  .empty {
+    padding-block: 48px;
+    color: var(--muted);
+  }
+
+  @media (min-width: 720px) {
+    .hero {
+      grid-template-columns: 1fr auto;
+      gap: 48px;
+      align-items: center;
+      margin-block: 32px 64px;
+    }
+
+    .badge {
+      order: 0;
+      width: clamp(240px, 28vw, 320px);
+    }
+  }
+</style>

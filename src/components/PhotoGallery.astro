@@ -1,0 +1,139 @@
+---
+import { getImage, Image } from "astro:assets";
+import type { Photo } from "../lib/photos";
+
+interface Props {
+  photos: Photo[];
+}
+
+const enlargedWidth = 1600;
+const { photos } = Astro.props;
+const items = await Promise.all(
+  photos.map(async (photo) => {
+    const width = Math.min(enlargedWidth, photo.src.width);
+    const enlarged = await getImage({ src: photo.src, width });
+    return { ...photo, enlarged };
+  }),
+);
+---
+
+<ul>
+  {items.map(({ src, alt, enlarged }) => (
+    <li>
+      <button
+        type="button"
+        aria-label={`Enlarge ${alt}`}
+        data-photo={enlarged.src}
+        data-alt={alt}
+        data-width={enlarged.attributes.width}
+        data-height={enlarged.attributes.height}
+      >
+        <Image
+          src={src}
+          alt={alt}
+          widths={[400, 800]}
+          sizes="(min-width: 720px) 352px, 50vw"
+        />
+      </button>
+    </li>
+  ))}
+</ul>
+
+<dialog data-lightbox aria-label="Enlarged photo">
+  <img data-enlarged alt="" />
+  <button class="close" type="button" aria-label="Close">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M6 6l12 12M18 6L6 18" />
+    </svg>
+  </button>
+</dialog>
+
+<script>
+  import "../scripts/photo-lightbox";
+</script>
+
+<style>
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(45%, 280px), 1fr));
+    gap: 16px;
+  }
+
+  button {
+    display: block;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  li button {
+    width: 100%;
+    border-radius: var(--radius);
+    cursor: zoom-in;
+  }
+
+  li img {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: var(--radius);
+    object-fit: cover;
+  }
+
+  dialog {
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    padding: 64px 20px;
+    border: 0;
+    background: var(--bg);
+    color: var(--text);
+    cursor: zoom-out;
+  }
+
+  dialog[open] {
+    display: grid;
+    place-items: center;
+    animation: appear var(--ease);
+  }
+
+  dialog img {
+    width: auto;
+    max-height: calc(100dvh - 128px);
+    border-radius: var(--radius);
+  }
+
+  .close {
+    position: fixed;
+    top: max(12px, env(safe-area-inset-top));
+    right: max(12px, env(safe-area-inset-right));
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+  }
+
+  .close:hover {
+    color: var(--accent);
+  }
+
+  svg {
+    width: 24px;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+  }
+
+  :global(html:has(dialog[open])) {
+    overflow: hidden;
+  }
+
+  @keyframes appear {
+    from {
+      opacity: 0;
+    }
+  }
+</style>

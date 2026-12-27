@@ -1,0 +1,280 @@
+---
+import { getImage } from "astro:assets";
+import IngredientControls from "../../components/IngredientControls.astro";
+import IngredientList from "../../components/IngredientList.astro";
+import PhotoGallery from "../../components/PhotoGallery.astro";
+import RecipeCover from "../../components/RecipeCover.astro";
+import Page from "../../layouts/Page.astro";
+import { getRecipes, type Recipe } from "../../lib/content";
+import { formatYield } from "../../lib/measure";
+import { splitAround } from "../../lib/text";
+import { formatMinutes } from "../../lib/time";
+import { joinBase } from "../../lib/urls";
+
+interface Props {
+  recipe: Recipe;
+}
+
+export async function getStaticPaths() {
+  const recipes = await getRecipes();
+  return recipes.map((recipe) => ({
+    params: { id: recipe.id },
+    props: { recipe },
+  }));
+}
+
+const { recipe } = Astro.props;
+const { data } = recipe;
+const [cover, ...gallery] = recipe.photos;
+const shareImage =
+  cover && (await getImage({ src: cover.src, width: 1200, format: "jpg" }));
+
+const credit = data.source && splitAround(data.description, data.source.name);
+const showSourceLink = data.source && data.steps.length > 0 && !credit;
+
+const hasUnits = data.ingredients.some(({ items }) =>
+  items.some(({ us, metric }) => us && metric),
+);
+
+const facts = [
+  { label: "Prep", value: data.time.prep && formatMinutes(data.time.prep) },
+  { label: "Rest", value: data.time.rest && formatMinutes(data.time.rest) },
+  { label: "Bake", value: data.time.bake && formatMinutes(data.time.bake) },
+  { label: "Makes", value: data.makes && formatYield(data.makes) },
+].filter(({ value }) => value);
+---
+
+<Page title={data.title} description={data.description} image={shareImage?.src}>
+  <a class="back" href={joinBase(import.meta.env.BASE_URL, "")}>
+    All recipes
+  </a>
+  <article>
+    <header>
+      <div class="intro">
+        <h1>{data.title}</h1>
+        <p class="description">
+          {credit && data.source ? (
+            <>
+              {credit.before}
+              <a href={data.source.url} target="_blank" rel="noopener">
+                {data.source.name}
+              </a>
+              {credit.after}
+            </>
+          ) : (
+            data.description
+          )}
+        </p>
+        {facts.length > 0 && (
+          <dl>
+            {facts.map(({ label, value }) => (
+              <div>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
+        {data.steps.length === 0 && data.source && (
+          <a class="button" href={data.source.url}>
+            Get the recipe at {data.source.name}
+          </a>
+        )}
+      </div>
+      <RecipeCover
+        recipe={recipe}
+        priority
+        sizes="(min-width: 860px) 544px, 100vw"
+      />
+    </header>
+
+    <div class="body">
+      {data.ingredients.length > 0 && (
+        <section class="ingredients">
+          <h2>Ingredients</h2>
+          <IngredientControls makes={data.makes} hasUnits={hasUnits} />
+          <IngredientList groups={data.ingredients} />
+        </section>
+      )}
+      <div class="method">
+        {data.steps.length > 0 && (
+          <section>
+            <h2>Steps</h2>
+            <ol>
+              {data.steps.map((step) => (
+                <li>{step}</li>
+              ))}
+            </ol>
+          </section>
+        )}
+        {data.notes.length > 0 && (
+          <section>
+            <h2>Notes</h2>
+            {data.notes.map((note) => (
+              <p>{note}</p>
+            ))}
+          </section>
+        )}
+        {(showSourceLink || data.instagramPost) && (
+          <section class="links">
+            {showSourceLink && data.source && (
+              <a href={data.source.url}>
+                Original recipe at {data.source.name}
+              </a>
+            )}
+            {data.instagramPost && (
+              <a
+                href={data.instagramPost}
+                data-goatcounter-click="instagram-post"
+              >
+                See our post on Instagram
+              </a>
+            )}
+          </section>
+        )}
+      </div>
+    </div>
+
+    {gallery.length > 0 && (
+      <section class="photos">
+        <h2>Photos</h2>
+        <PhotoGallery photos={gallery} />
+      </section>
+    )}
+  </article>
+</Page>
+
+<style>
+  .back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-bottom: 8px;
+    color: var(--muted);
+    text-underline-offset: 4px;
+  }
+
+  .back:hover {
+    color: var(--accent);
+  }
+
+  header {
+    display: grid;
+    gap: 32px;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 6vw, 3rem);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  h2 {
+    margin-bottom: 16px;
+    font-size: 1.5rem;
+  }
+
+  .description {
+    max-width: 48ch;
+    margin-top: 16px;
+    color: var(--muted);
+    font-size: 1.125rem;
+  }
+
+  dl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 32px;
+    margin-top: 24px;
+  }
+
+  dt {
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+
+  dd {
+    font-weight: 600;
+  }
+
+  .description a {
+    text-underline-offset: 4px;
+  }
+
+  .description a:hover {
+    color: var(--accent);
+  }
+
+  .button {
+    margin-top: 32px;
+  }
+
+  .body {
+    display: grid;
+    gap: 48px;
+    margin-top: 48px;
+  }
+
+  .method {
+    display: grid;
+    gap: 48px;
+    align-content: start;
+    max-width: 65ch;
+  }
+
+  ol {
+    display: grid;
+    gap: 24px;
+    counter-reset: step;
+  }
+
+  ol li {
+    display: grid;
+    grid-template-columns: 32px 1fr;
+    font-size: 1.125rem;
+    counter-increment: step;
+  }
+
+  ol li::before {
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-weight: 700;
+    content: counter(step);
+  }
+
+  .links {
+    display: grid;
+    justify-items: start;
+  }
+
+  .links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--accent);
+    font-weight: 600;
+    text-underline-offset: 4px;
+  }
+
+  .photos {
+    margin-top: 64px;
+  }
+
+  @media (min-width: 860px) {
+    header {
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .body {
+      grid-template-columns: 320px 1fr;
+      gap: 64px;
+      margin-top: 64px;
+    }
+
+    .method:only-child {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

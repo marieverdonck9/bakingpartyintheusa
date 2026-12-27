@@ -1,0 +1,84 @@
+---
+interface Props {
+  legend: string;
+  name: string;
+  options: { value: string; label: string }[];
+}
+
+const { legend, name, options } = Astro.props;
+---
+
+<fieldset>
+  <legend class="visually-hidden">{legend}</legend>
+  {options.map(({ value, label }, index) => (
+    <label>
+      <input
+        class="visually-hidden"
+        type="radio"
+        name={name}
+        value={value}
+        checked={index === 0}
+      />
+      <span>{label}</span>
+    </label>
+  ))}
+</fieldset>
+
+<style>
+  fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  label {
+    position: relative;
+    cursor: pointer;
+  }
+
+  span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding-inline: 16px;
+    border-radius: 999px;
+    background: var(--surface);
+    font-weight: 500;
+    transition:
+      background-color var(--ease),
+      color var(--ease);
+  }
+
+  label:hover span {
+    background: var(--line);
+  }
+
+  input:checked + span {
+    background: var(--text);
+    color: var(--bg);
+  }
+
+  input:focus-visible + span {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 599px) {
+    fieldset {
+      gap: 4px;
+    }
+
+    label {
+      flex: auto;
+    }
+
+    span {
+      padding-inline: 8px;
+      font-size: 0.875rem;
+    }
+  }
+</style>

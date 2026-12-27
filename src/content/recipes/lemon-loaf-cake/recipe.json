@@ -1,0 +1,58 @@
+{
+  "title": "Lemon loaf cake",
+  "description": "A bright, tender loaf with a sharp lemon glaze.",
+  "category": "cakes",
+  "date": "2026-12-05",
+  "makes": { "count": 10, "name": "slice", "plural": "slices" },
+  "time": { "prep": 20, "bake": 50 },
+  "ingredients": [
+    {
+      "title": "Cake",
+      "items": [
+        {
+          "name": "all-purpose flour",
+          "us": { "amount": 1.5, "unit": "cup" },
+          "metric": { "amount": 190, "unit": "g" }
+        },
+        { "name": "baking powder", "us": { "amount": 2, "unit": "tsp" } },
+        { "name": "fine salt", "us": { "amount": 0.5, "unit": "tsp" } },
+        {
+          "name": "granulated sugar",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 200, "unit": "g" }
+        },
+        { "name": "lemon, zested", "plural": "lemons, zested", "count": 2 },
+        { "name": "lemon juice", "us": { "amount": 2, "unit": "tbsp" } },
+        { "name": "large egg", "plural": "large eggs", "count": 3 },
+        {
+          "name": "plain whole-milk yogurt",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 240, "unit": "g" }
+        },
+        {
+          "name": "neutral oil",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 120, "unit": "ml" }
+        }
+      ]
+    },
+    {
+      "title": "Glaze",
+      "items": [
+        {
+          "name": "powdered sugar",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 120, "unit": "g" }
+        },
+        { "name": "lemon juice", "us": { "amount": 2, "unit": "tbsp" } }
+      ]
+    }
+  ],
+  "steps": [
+    "Heat the oven to 350°F (175°C). Line a 9 by 5 inch (23 by 13 cm) loaf pan with parchment paper.",
+    "Rub the lemon zest into the sugar until fragrant. Whisk in the eggs, yogurt, lemon juice, and oil.",
+    "Fold in the flour, baking powder, and salt until smooth.",
+    "Bake for 50 to 55 minutes, until a skewer comes out clean. Cool completely.",
+    "Whisk the glaze and pour it over the cooled cake. Let it set before slicing."
+  ]
+}

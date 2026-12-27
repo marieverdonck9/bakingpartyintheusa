@@ -1,0 +1,73 @@
+---
+import { categoryLabel } from "../lib/categories";
+import OptionGroup from "./OptionGroup.astro";
+
+interface Props {
+  categories: string[];
+}
+
+const { categories } = Astro.props;
+const options = [
+  { value: "", label: "All" },
+  ...categories.map((value) => ({ value, label: categoryLabel(value) })),
+];
+---
+
+<form data-filter role="search">
+  <label class="visually-hidden" for="search">
+    Search recipes
+  </label>
+  <input
+    id="search"
+    class="search"
+    type="search"
+    name="text"
+    placeholder="Search by name or ingredient"
+    autocomplete="off"
+    enterkeyhint="search"
+  />
+  <div class="categories">
+    <OptionGroup legend="Category" name="category" options={options} />
+  </div>
+</form>
+
+<script>
+  import "../scripts/recipe-filter";
+</script>
+
+<style>
+  form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+  }
+
+  .search {
+    flex: 1 1 280px;
+    max-width: 400px;
+    min-height: 48px;
+    padding: 8px 20px;
+    border: 1px solid var(--control);
+    border-radius: 999px;
+    background: var(--bg);
+    color: var(--text);
+  }
+
+  .search::placeholder {
+    color: var(--muted);
+    opacity: 1;
+  }
+
+  @media (max-width: 599px) {
+    .search {
+      max-width: none;
+    }
+
+    .categories {
+      flex: 1 1 100%;
+    }
+  }
+</style>

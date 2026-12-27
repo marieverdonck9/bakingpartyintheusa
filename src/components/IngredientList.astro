@@ -1,0 +1,73 @@
+---
+import type { Recipe } from "../lib/content";
+import { describeIngredient } from "../lib/measure";
+
+interface Props {
+  groups: Recipe["data"]["ingredients"];
+}
+
+const { groups } = Astro.props;
+---
+
+{groups.map(({ title, items }) => (
+  <div class="group">
+    {title && <h3>{title}</h3>}
+    <ul>
+      {items.map((ingredient) => {
+        const { amount, name } = describeIngredient(ingredient, "us", 1);
+        return (
+          <li>
+            <label data-ingredient={JSON.stringify(ingredient)}>
+              <input type="checkbox" autocomplete="off" />
+              <span>
+                {amount && <strong data-amount>{amount}</strong>}{" "}
+                <span data-name>{name}</span>
+              </span>
+            </label>
+          </li>
+        );
+      })}
+    </ul>
+  </div>
+))}
+
+<style>
+  .group + .group {
+    margin-top: 24px;
+  }
+
+  h3 {
+    margin-bottom: 8px;
+    font-size: 1rem;
+  }
+
+  label {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    min-height: 44px;
+    padding-block: 10px;
+    cursor: pointer;
+  }
+
+  input {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    accent-color: var(--accent);
+  }
+
+  strong {
+    font-weight: 600;
+  }
+
+  span {
+    transition: color var(--ease);
+  }
+
+  input:checked + span {
+    color: var(--muted);
+    text-decoration: line-through;
+  }
+</style>

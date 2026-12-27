@@ -1,0 +1,43 @@
+---
+import { Image } from "astro:assets";
+import type { Recipe } from "../lib/content";
+import CategoryArt from "./CategoryArt.astro";
+
+interface Props {
+  recipe: Recipe;
+  sizes: string;
+  priority?: boolean;
+}
+
+const { recipe, sizes, priority = false } = Astro.props;
+const [photo] = recipe.photos;
+---
+
+<div class="cover" style={`view-transition-name: cover-${recipe.id}`}>
+  {photo ? (
+    <Image
+      src={photo.src}
+      alt={photo.alt}
+      widths={[400, 800, 1200]}
+      sizes={sizes}
+      priority={priority}
+    />
+  ) : (
+    <CategoryArt category={recipe.data.category} />
+  )}
+</div>
+
+<style>
+  .cover {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+</style>

@@ -1,0 +1,74 @@
+---
+import { categoryLabel } from "../lib/categories";
+import type { Recipe } from "../lib/content";
+import { formatMinutes, totalMinutes } from "../lib/time";
+import { joinBase, recipePath } from "../lib/urls";
+import RecipeCover from "./RecipeCover.astro";
+
+interface Props {
+  recipe: Recipe;
+  priority: boolean;
+}
+
+const { recipe, priority } = Astro.props;
+const { title, category, time, ingredients } = recipe.data;
+const label = categoryLabel(category);
+const minutes = totalMinutes(time);
+const details = [label, minutes > 0 && formatMinutes(minutes)].filter(Boolean);
+const searchText = [
+  title,
+  label,
+  ...ingredients.flatMap(({ items }) =>
+    items.flatMap(({ name, plural = "" }) => [name, plural]),
+  ),
+].join(" ");
+---
+
+<li data-recipe data-category={category} data-text={searchText}>
+  <a href={joinBase(import.meta.env.BASE_URL, recipePath(recipe.id))}>
+    <div class="media">
+      <RecipeCover
+        recipe={recipe}
+        priority={priority}
+        sizes="(min-width: 960px) 352px, (min-width: 600px) 50vw, 100vw"
+      />
+    </div>
+    <h2>{title}</h2>
+    <p>{details.join(", ")}</p>
+  </a>
+</li>
+
+<style>
+  a {
+    display: block;
+    border-radius: var(--radius);
+    text-decoration: none;
+  }
+
+  .media {
+    margin-bottom: 16px;
+    transition: transform var(--ease);
+  }
+
+  a:hover .media {
+    transform: translateY(-4px);
+  }
+
+  a:active .media {
+    transform: scale(0.98);
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    transition: color var(--ease);
+  }
+
+  a:hover h2 {
+    color: var(--accent);
+  }
+
+  p {
+    margin-top: 4px;
+    color: var(--muted);
+  }
+</style>
