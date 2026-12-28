@@ -1,0 +1,97 @@
+{
+  "title": "Fruit pie",
+  "description": "Delicious versatile recipe.",
+  "category": "pie",
+  "date": "2026-12-25",
+  "makes": { "count": 1, "name": "pie", "plural": "pies" },
+  "time": { "prep": 25, "rest": 4, "bake": 25 },
+  "ingredients": [
+    {
+      "title": "Pie Crust",
+      "items": [
+        {
+          "name": "AP flour",
+          "us": { "amount": 1.5, "unit": "cup" },
+          "metric": { "amount": 180, "unit": "g" }
+        },
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 1, "unit": "tbsp" },
+          "metric": { "amount": 12, "unit": "g" }
+        },
+        {
+          "name": "Salt",
+          "us": { "amount": 0.25, "unit": "tsp" }
+        },
+        {
+          "name": "Unsalted butter - cold and cubed",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 113, "unit": "g" }
+        },
+        {
+          "name": "Ice cold water",
+          "us": { "amount": 0.25, "unit": "cup" },
+          "metric": { "amount": 60, "unit": "ml" }
+        }
+      ]
+    },
+    {
+      "title": "Crème Pâtissière",
+      "items": [
+        {
+          "name": "Egg yolk",
+          "plural": "Egg yolks",
+          "count": 4
+        },
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 6, "unit": "tbsp" },
+          "metric": { "amount": 75, "unit": "g" }
+        },
+        {
+          "name": "Cornstarch",
+          "us": { "amount": 3, "unit": "tbsp" },
+          "metric": { "amount": 30, "unit": "g" }
+        },
+        {
+          "name": "Milk",
+          "us": { "amount": 2, "unit": "cup" },
+          "metric": { "amount": 480, "unit": "ml" }
+        },
+        {
+          "name": "Unsalted butter + a pinch of salt",
+          "us": { "amount": 3, "unit": "tbsp" },
+          "metric": { "amount": 43, "unit": "g" }
+        },
+        {
+          "name": "Vanilla extract",
+          "us": { "amount": 1, "unit": "tbsp" }
+        }
+      ]
+    },
+    {
+      "title": "Fruit Topping",
+      "items": [
+        {
+          "name": "Sliced fruit",
+          "us": { "amount": 3, "unit": "cup" }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    "Prepare the pie crust: See post on making pie crust.",
+    "Prepare the crème pâtissière: In a saucepan, heat the milk over medium-high heat until it reaches a gentle simmer. Meanwhile, combine the egg yolks, cornstarch, sugar, salt, and vanilla in a large heatproof bowl. Whisk until smooth and set aside. Do not heat the egg mixture directly at this stage. Once the milk is almost boiling, remove it from the heat and gradually pour about half into the egg mixture, whisking slowly and continuously to temper the eggs. Once well combined, pour the mixture back into the saucepan with the remaining milk.",
+    "Cook the crème pâtissière: Return the saucepan to medium heat and whisk continuously until the custard begins to thicken, about 1–2 minutes. Continue whisking until the custard comes to a gentle boil. Lower the heat and cook for another 1–2 minutes after the first bubbles appear, making sure to whisk constantly. Remove from the heat and add the butter. Whisk until the butter is completely incorporated. Optionally, pass the custard through a fine-mesh sieve to remove any lumps.",
+    "Chill the crème pâtissière: Transfer the custard to a bowl and immediately cover the surface with plastic wrap, making sure the wrap touches the entire surface. This prevents a skin from forming. Let cool to room temperature, then refrigerate for a few hours, or until completely chilled. The custard will firm up as it cools. Before using, whisk it again until smooth and creamy.",
+    "Preheat the oven to 400°F (205°C).",
+    "Lightly grease a 9-inch (23 cm) pie dish. Roll out the chilled pie dough on a lightly floured surface and carefully transfer it to the pie dish. Gently press the dough into the bottom and sides, trim any excess, and shape the edges as desired. Place the prepared pie crust back in the refrigerator for 10–15 minutes. Keeping the dough cold helps prevent it from shrinking during baking.",
+    "Blind bake the pie crust: Line the chilled crust with parchment paper and fill it with dried beans, uncooked rice, or pie weights, making sure the bottom and sides are well supported. Bake for 15 minutes. Carefully remove the parchment paper and weights, then return the crust to the oven and bake for another 10 minutes, or until lightly golden. Let the pie crust cool completely at room temperature before adding the filling. It is important that the crust is fully baked and cooled, as the assembled pie will not be baked again.",
+    "Assemble the fruit tart: Whisk the chilled crème pâtissière until smooth, then spread it evenly over the bottom of the cooled pie crust. Arrange the fresh fruit on top of the pastry cream as desired. Refrigerate until ready to serve."
+  ],
+  "notes": [
+    "Use any type of fruit, for instance kiwi (4 large), strawberry (25 medium), mixed berries, ...",
+    "Store the pie: up to 4 days in the fridge (covered).",
+    "For a more detailed explanation on crème pâtissière, you can check out https://www.theflavorbender.com/creme-patissiere-vanilla-pastry-cream/ "
+  ]
+}
