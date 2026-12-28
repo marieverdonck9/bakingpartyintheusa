@@ -1,0 +1,45 @@
+{
+  "title": "No Bake Energy Balls",
+  "description": "Quick and easy snack.",
+  "category": "other",
+  "date": "2025-02-09",
+  "makes": { "count": 1, "name": "pie", "plural": "pies" },
+  "time": { "prep": 5, "rest": 60 },
+  "ingredients": [
+    {
+      "title": "Energy Balls",
+      "items": [
+        {
+          "name": "Rolled oats",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 90, "unit": "g" }
+        },
+        {
+          "name": "Chocolate chips",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 90, "unit": "g" }
+        },
+        {
+          "name": "Ground flaxseed meal",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 55, "unit": "g" }
+        },
+        {
+          "name": "Peanut Butter",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 125, "unit": "g" }
+        },
+        {
+          "name": "Honey",
+          "us": { "amount": 0.333, "unit": "cup" },
+          "metric": { "amount": 113, "unit": "g" }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    "In a large bowl, combine all ingredients. Form into balls using hands.",
+    "Freeze until set (about 1 hour)."
+  ],
+  "notes": ["Store the energy balls: in the fridge (airtight container)."]
+}
