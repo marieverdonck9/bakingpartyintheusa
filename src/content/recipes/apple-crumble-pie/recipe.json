@@ -1,0 +1,123 @@
+{
+  "title": "Apple Crumble Pie",
+  "description": "Inspired by Sally's Baking Addiction.",
+  "category": "pie",
+  "date": "2026-12-13",
+  "makes": { "count": 1, "name": "pie", "plural": "pies" },
+  "time": { "prep": 180, "bake": 60 },
+  "ingredients": [
+    {
+      "title": "Pie Crust",
+      "items": [
+        {
+          "name": "AP flour",
+          "us": { "amount": 1.5, "unit": "cup" },
+          "metric": { "amount": 180, "unit": "g" }
+        },
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 1, "unit": "tbsp" },
+          "metric": { "amount": 12, "unit": "g" }
+        },
+        {
+          "name": "Salt",
+          "us": { "amount": 0.25, "unit": "tsp" }
+        },
+        {
+          "name": "Unsalted butter - cold and cubed",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 113, "unit": "g" }
+        },
+        {
+          "name": "Ice cold water",
+          "us": { "amount": 0.25, "unit": "cup" },
+          "metric": { "amount": 60, "unit": "ml" }
+        }
+      ]
+    },
+    {
+      "title": "Apple Filling",
+      "items": [
+        {
+          "name": "Apple",
+          "plural": "Apples",
+          "count": 6
+        },
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 100, "unit": "g" }
+        },
+        {
+          "name": "AP flour",
+          "us": { "amount": 0.25, "unit": "cup" },
+          "metric": { "amount": 30, "unit": "g" }
+        },
+        {
+          "name": "Lemon juice",
+          "us": { "amount": 1, "unit": "tbsp" },
+          "metric": { "amount": 15, "unit": "ml" }
+        },
+        {
+          "name": "Ground cinnamon",
+          "us": { "amount": 1.5, "unit": "tsp" }
+        },
+        {
+          "name": "Ground cloves",
+          "us": { "amount": 0.25, "unit": "tsp" }
+        },
+        {
+          "name": "Ground nutmeg",
+          "us": { "amount": 0.25, "unit": "tsp" }
+        },
+        {
+          "name": "Vanilla extract",
+          "us": { "amount": 1, "unit": "tsp" }
+        }
+      ]
+    },
+    {
+      "title": "Crumble Topping",
+      "items": [
+        {
+          "name": "Light brown sugar",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 100, "unit": "g" }
+        },
+        {
+          "name": "Ground cinnamon",
+          "us": { "amount": 1, "unit": "tsp" }
+        },
+        {
+          "name": "AP flour",
+          "us": { "amount": 0.75, "unit": "cup" },
+          "metric": { "amount": 90, "unit": "g" }
+        },
+        {
+          "name": "Unsalted butter - melted and slightly cooled",
+          "us": { "amount": 5, "unit": "tbsp" },
+          "metric": { "amount": 71, "unit": "g" }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    "Prepare the pie crust: See post on making pie crust. No need to parbake the crust for this recipe.",
+    "Prepare the crumble topping: Combine the brown sugar, cinnamon, and flour. Add the melted butter and mix until a thick, crumbly mixture forms. It is important to use melted butter, otherwise the crumble won't come together well. Refrigerate until ready to use. Keeping the crumble cold will help it maintain its texture during baking.",
+    "Prepare the apple filling: Peel, core, and slice the apples into thin slices. Try to keep the apple slices similar in thickness so that they bake evenly. In a bowl, combine the apples, granulated sugar, flour, lemon juice, cinnamon, cloves, nutmeg, and vanilla extract. Mix until all the apple slices are evenly coated.",
+    "Preheat the oven to 400°F (205°C).",
+    "Lightly grease a 9-inch (23 cm) pie dish. Roll out the chilled pie dough on a lightly floured surface and carefully transfer it to the pie dish. Gently press the dough into the bottom and sides, trim any excess, and shape the edges as desired. Place the prepared pie crust back in the refrigerator for 10–15 minutes. Keeping the dough cold helps prevent it from shrinking during baking.",
+    "Spoon the apple filling into the chilled pie crust. Sprinkle the crumble topping evenly over the apples. Place a baking sheet under your pie pan to catch any juices that may run over during baking.",
+    "Bake for 20 minutes at 400°F (205°C). Then, reduce the oven temperature to 375°F (190°C) and cover the edges of the pie crust with aluminum foil to prevent them from browning too quickly. Bake for another 35–45 minutes, or until the crust is golden brown and the apple filling is bubbling around the edges. If the crumble starts to brown too much, cover the top of the pie with aluminum foil. Make sure to regularly check the pie as it is baking. In my experience, it tends to run out and become a little bit of a mess, so you want to keep an eye out for that. If that does happen, you can remove the filling on the baking sheet usign a paper towel to avoid it burning.",
+    "Allow the pie to cool at room temperature before slicing. This is important to give the apple filling enough time to thicken and set (aim for 3 hours minimum)."
+  ],
+  "notes": [
+    "I like to use a combination of juicier apples such as McIntosh/Cortland and more firm apples such as Granny Smith/Honeycrisp. For instance 4 small McIntosh and 2 large Granny Smith apples.",
+    "Pairs amazingly with vanille ice cream and salted caramel.",
+    "Store the pie: up to 5 days in the fridge (covered)."
+  ],
+  "source": {
+    "name": "Sally's Baking Addiction",
+    "url": "https://sallysbakingaddiction.com/apple-crumble-pie/"
+  }
+}
