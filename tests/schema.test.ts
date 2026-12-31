@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+import saltedCaramel from "../src/content/recipes/salted-caramel/recipe.json";
 import { recipeSchema } from "../src/lib/schema";
 
 const recipe = {
@@ -18,6 +19,10 @@ describe("recipeSchema", () => {
     const source = { name: "Kitchen", url: "https://example.com/pie" };
     expect(accepts({})).toBe(true);
     expect(accepts({ steps: [], source })).toBe(true);
+  });
+
+  test("accepts the salted caramel recipe content", () => {
+    expect(recipeSchema.safeParse(saltedCaramel).success).toBe(true);
   });
 
   test("accepts any category and normalizes it", () => {

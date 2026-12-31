@@ -3,7 +3,7 @@
   "description": "Inspired by Sally's Baking Addiction.",
   "category": "other",
   "date": "2026-12-13",
-  "makes": { "count": 1, "name": "cup", "cups": "pies" },
+  "makes": { "count": 1, "name": "cup", "plural": "pies" },
   "time": { "prep": 5, "bake": 15 },
   "ingredients": [
   {
