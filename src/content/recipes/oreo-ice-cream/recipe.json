@@ -1,0 +1,57 @@
+{
+  "title": "Oreo Ice Cream",
+  "description": "Requires an ince cream maker.",
+  "category": "ice cream",
+  "date": "2026-12-31",
+  "makes": { "count": 1, "name": "quart", "plural": "quarts" },
+  "time": { "prep": 25, "rest": 300, "bake": 0 },
+  "ingredients": [
+    {
+      "title": "Ice Cream Base",
+      "items": [
+        {
+          "name": "Whole milk",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 240, "unit": "ml" }
+        },
+        {
+          "name": "Heavy cream",
+          "us": { "amount": 2, "unit": "cup" },
+          "metric": { "amount": 480, "unit": "ml" }
+        },
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 0.75, "unit": "cup" },
+          "metric": { "amount": 150, "unit": "g" }
+        },
+        {
+          "name": "Salt",
+          "us": { "amount": 1, "unit": "pinch" }
+        }
+      ]
+    },
+    {
+      "title": "Cookies",
+      "items": [
+        {
+          "name": "Oreo cookies",
+          "plural": "Oreo cookies",
+          "count": 20
+        }
+      ]
+    }
+  ],
+  "steps": [
+    "In a saucepan, combine the milk, granulated sugar, heavy cream and salt. Place on low heat and whisk until the sugar is completely dissolved (about 5 minutes). Let it cool at room temperature for about 30 minutes.",
+    "Once slighty cooled down, place the ice cream base in the refrigerator for at least 2 hours, until thoroughly chilled. You can also leave it overnight. It is very important that the mixture is cold before placing it in the ice cream maker, as this will help it freeze more efficiently and develop a creamy texture.",
+    "Using your hands, crush the Oreo cookies. We like to have a mix of larger and smaller pieces.",
+    "Prepare the ice cream maker: Attach the frozen ice cream maker bowl and paddle to your mixer according to the manufacturer's instructions. Make sure the bowl has been frozen for the recommended amount of time before starting. We use the KitchenAid attachement and leave it in the freezer for at least 36-48 hours.",
+    "Pour the chilled ice cream base into the ice cream maker and churn on a low setting for about 20 minutes, or until the mixture has thickened.",
+    "Once the ice cream has finished churning, gently fold in the crushed Oreo cookies using a spoon or spatula. Do not do this in the freezer bowl as this could damage the bowl. We found the easiest way to add the Oreo and ice cream in layers into our freezer-safe airtight container, and then mix using a spoon to make sure it is evenly distributed throughout the ice cream.",
+    "Freeze for another 2–3 hours minimum."
+  ],
+  "notes": [
+    "Make sure the ice cream maker bowl is completely frozen before starting. Your ice cream will fail if this is not the case.",
+    "For extra flavor, you can add 1 teaspoon of vanilla extract to the ice cream base."
+  ]
+}
