@@ -9,66 +9,71 @@
     "plural": "buns"
   },
   "time": {
-    "prep": 30, "rest": 120, "bake": 10},
+    "prep": 30,
+    "rest": 120,
+    "bake": 10
+  },
   "ingredients": [
-  {
-    "name": "Bread flour",
-    "us": { "amount": 2, "unit": "cups" },
-    "metric": { "amount": 250, "unit": "g" }
-  },
-  {
-    "name": "Granulated sugar",
-    "us": { "amount": 2, "unit": "tbsp" },
-    "metric": { "amount": 25, "unit": "g" }
-  },
-  {
-    "name": "Salt",
-    "us": { "amount": 1, "unit": "tsp" },
-    "metric": { "amount": 5, "unit": "g" }
-  },
-  {
-    "name": "Dry yeast",
-    "us": { "amount": 1.667, "unit": "tsp" },
-    "metric": { "amount": 5, "unit": "g" }
-  },
-  {
-    "name": "Unsalted butter - Room temperature",
-    "us": { "amount": 3, "unit": "tbsp" },
-    "metric": { "amount": 43, "unit": "g" }
-  },
-  {
-    "name": "Whole milk - Lukewarm",
-    "us": { "amount": 0.5, "unit": "cup" },
-    "metric": { "amount": 125, "unit": "ml" }
-  },
-  {
-    "name": "Egg - Room temperature",
-    "plural": "Eggs",
-    "count": 1
-  },
-  {
-    "name": "Lemon zest",
-    "us": { "amount": 0.25, "unit": "lemon" },
-    "metric": { "amount": 0.25, "unit": "lemon" }
-  },
-  {
-    "name": "Raisins",
-    "us": { "amount": 1, "unit": "cup" },
-    "metric": { "amount": 150, "unit": "g" }
-  },
-  {
-    "name": "Cinnamon stick - Optional",
-    "us": { "amount": 1, "unit": "stick" },
-    "metric": { "amount": 1, "unit": "stick" }
-  }
+    {
+      "items": [
+        {
+          "name": "Bread flour",
+          "us": { "amount": 2, "unit": "cup" },
+          "metric": { "amount": 250, "unit": "g" }
+        },
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 2, "unit": "tbsp" },
+          "metric": { "amount": 25, "unit": "g" }
+        },
+        {
+          "name": "Salt",
+          "us": { "amount": 1, "unit": "tsp" },
+          "metric": { "amount": 5, "unit": "g" }
+        },
+        {
+          "name": "Dry yeast",
+          "us": { "amount": 1.667, "unit": "tsp" },
+          "metric": { "amount": 5, "unit": "g" }
+        },
+        {
+          "name": "Unsalted butter - Room temperature",
+          "us": { "amount": 3, "unit": "tbsp" },
+          "metric": { "amount": 43, "unit": "g" }
+        },
+        {
+          "name": "Whole milk - Lukewarm",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 125, "unit": "ml" }
+        },
+        {
+          "name": "Egg - Room temperature",
+          "plural": "Eggs",
+          "count": 1
+        },
+        {
+          "name": "Lemon zest (about ¼ lemon)"
+        },
+        {
+          "name": "Raisins",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 150, "unit": "g" }
+        },
+        {
+          "name": "Cinnamon stick - Optional",
+          "plural": "Cinnamon sticks - Optional",
+          "count": 1
+        }
+      ]
+    }
   ],
   "steps": [
-  "Combine the raisins and optional cinnamon stick in a bowl. Pour boiling water over the fruit until fully covered and let soak for 15 minutes. Drain thoroughly, remove the cinnamon stick, and pat the raisins completely dry with a clean kitchen towel or paper towels.",
-  "Mix the bread flour, granulated sugar, salt, and dry yeast together in a large mixing bowl. Heat the milk in a saucepan until lukewarm, then add it to the dry ingredients along with the egg, room-temperature butter, and lemon zest. Knead for 15 minutes using a stand mixer or 25 minutes by hand, until the dough is smooth and elastic.",
-  "Add the raisins to the dough and gently fold them in until evenly distributed. Place the dough in a greased bowl, cover, and let rise at room temperature for 1 hour, or until doubled in size.",
-  "Divide the dough into 6 equal pieces. Shape each piece into a round bun by folding the edges toward the center and gently rounding the dough. Place the buns seam-side down on a baking sheet, cover loosely with greased plastic wrap, and let rise for another hour.",
-  "Preheat the oven to 400°F (210°C). Place an oven-safe dish on the bottom rack of the oven while it preheats.",
-  "Bake for 10-12 minutes, or until golden brown. Optionally, brush the buns with butter while they are still warm for a soft, buttery finish. We usually do not do that and therefore don't obtain a golden shine (see pictures)."
+    "Combine the raisins and optional cinnamon stick in a bowl. Pour boiling water over the fruit until fully covered and let soak for 15 minutes. Drain thoroughly, remove the cinnamon stick, and pat the raisins completely dry with a clean kitchen towel or paper towels.",
+    "Mix the bread flour, granulated sugar, salt, and dry yeast together in a large mixing bowl. Heat the milk in a saucepan until lukewarm, then add it to the dry ingredients along with the egg, room-temperature butter, and lemon zest. Knead for 15 minutes using a stand mixer or 25 minutes by hand, until the dough is smooth and elastic.",
+    "Add the raisins to the dough and gently fold them in until evenly distributed. Place the dough in a greased bowl, cover, and let rise at room temperature for 1 hour, or until doubled in size.",
+    "Divide the dough into 6 equal pieces. Shape each piece into a round bun by folding the edges toward the center and gently rounding the dough. Place the buns seam-side down on a baking sheet, cover loosely with greased plastic wrap, and let rise for another hour.",
+    "Preheat the oven to 400°F (210°C). Place an oven-safe dish on the bottom rack of the oven while it preheats.",
+    "Bake for 10-12 minutes, or until golden brown. Optionally, brush the buns with butter while they are still warm for a soft, buttery finish. We usually do not do that and therefore don't obtain a golden shine (see pictures)."
   ],
   "notes": [
     "The cinnamon stick is optional, but it adds a warmth to the raisins.",
