@@ -24,10 +24,7 @@
           "us": { "amount": 0.75, "unit": "cup" },
           "metric": { "amount": 150, "unit": "g" }
         },
-        {
-          "name": "Salt",
-          "us": { "amount": 1, "unit": "pinch" }
-        }
+        { "name": "Pinch of salt" }
       ]
     },
     {
