@@ -1,0 +1,44 @@
+{
+  "title": "Carrot & Cheese Pancakes",
+  "description": "Simple, savory pancakes made with steamed carrots, eggs, flour, and plenty of shredded cheese. An easy way to use up leftover carrots and cheese!",
+  "category": "other",
+  "date": "2026-12-31",
+  "makes": { "count": 8, "name": "pancake", "plural": "pancakes" },
+  "time": { "prep": 10, "rest": 0, "bake": 15 },
+  "ingredients": [
+    {
+      "title": "Carrot & Cheese Pancakes",
+      "items": [
+        {
+          "name": "Carrots",
+          "us": { "amount": 10.5, "unit": "oz" },
+          "metric": { "amount": 300, "unit": "g" }
+        },
+        {
+          "name": "Egg",
+          "plural": "Eggs",
+          "count": 2
+        },
+        {
+          "name": "AP flour",
+          "us": { "amount": 0.833, "unit": "cup" },
+          "metric": { "amount": 100, "unit": "g" }
+        },
+        {
+          "name": "Shredded cheese - measure with your heart!"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    "Wash the carrots and cut them into smaller pieces. Steam until completely tender and soft enough to mash easily with a fork. Transfer to a large bowl and mash until smooth. Let the mashed carrots cool slightly before adding the remaining ingredients.",
+    "Add the eggs to the mashed carrots and mix until well combined. Gradually add the flour and mix until you obtain a thick, evenly combined batter. Finally, fold in the shredded cheese. Measure the cheese with your heart! Add as much as you like, depending on how cheesy you want the pancakes to be.",
+    "Heat a little butter or olive oil in a frying pan over medium heat. Spoon small portions of the batter into the pan and gently flatten them with the back of a spoon. Cook for approximately 3–4 minutes on each side, or until golden brown and cooked through. Avoid using too much heat, as the outside can brown before the inside is fully cooked."
+  ],
+  "notes": [
+    "You can use any type of shredded cheese you like, such as cheddar, parmesan, or a combination of different cheeses.",
+    "The consistency of the batter will depend on how much moisture the carrots contain. If the batter is too wet, gradually add a little more flour until it is thick enough to hold its shape in the pan.",
+    "Make sure to let the mashed carrots cool slightly before adding the eggs to prevent them from cooking prematurely.",
+    "Store the cooked pancakes in an airtight container in the refrigerator for up to 3 days. Reheat in a pan or microwave."
+  ]
+}
