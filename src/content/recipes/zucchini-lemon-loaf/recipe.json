@@ -1,0 +1,85 @@
+{
+  "title": "Zucchini Lemon Loaf",
+  "description": "Inspired by Red Currant Bakery.",
+  "category": "loaf",
+  "date": "2026-09-09",
+  "makes": { "count": 1, "name": "loaf", "plural": "loaves" },
+  "time": { "prep": 20, "rest": 60, "bake": 60 },
+  "ingredients": [
+    {
+      "title": "Zucchini Lemon Cake",
+      "items": [
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 200, "unit": "g" }
+        },
+        {
+          "name": "Lemon zest (about 2 lemons)",
+          "us": { "amount": 2, "unit": "tbsp" }
+        },
+        {
+          "name": "Olive oil",
+          "us": { "amount": 0.875, "unit": "cup" },
+          "metric": { "amount": 190, "unit": "g" }
+        },
+        {
+          "name": "Ground cinnamon",
+          "us": { "amount": 1, "unit": "tsp" }
+        },
+        {
+          "name": "Ground ginger",
+          "us": { "amount": 1, "unit": "tsp" }
+        },
+        {
+          "name": "Salt",
+          "us": { "amount": 0.25, "unit": "tsp" }
+        },
+        {
+          "name": "Vanilla extract",
+          "us": { "amount": 1, "unit": "tsp" }
+        },
+        {
+          "name": "Egg",
+          "plural": "Eggs",
+          "count": 3
+        },
+        {
+          "name": "Zucchini",
+          "us": { "amount": 2.5, "unit": "cup" },
+          "metric": { "amount": 350, "unit": "g" }
+        },
+        {
+          "name": "AP flour",
+          "us": { "amount": 2, "unit": "cup" },
+          "metric": { "amount": 240, "unit": "g" }
+        },
+        {
+          "name": "Baking soda",
+          "us": { "amount": 1.5, "unit": "tsp" }
+        },
+        {
+          "name": "Baking powder",
+          "us": { "amount": 1, "unit": "tsp" }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F (175°C). Line a loaf pan with parchment paper.",
+    "Wash and finely grate the zucchini without peeling it. Measure the grated zucchini by weight. The moisture from the zucchini is important for keeping the loaf soft and tender.",
+    "In a large mixing bowl, combine the granulated sugar and lemon zest. Using your fingertips, rub the lemon zest into the sugar until the sugar becomes slightly moist and fragrant. This helps release the oils from the lemon zest and gives the loaf a stronger lemon flavor.",
+    "Add the olive oil, cinnamon, ginger, salt, and vanilla extract. Whisk until well combined. Add the eggs and whisk again until smooth. Finally, add the grated zucchini and mix until evenly distributed.",
+    "Add the flour, baking soda, and baking powder to the wet ingredients. Lightly whisk the baking soda and baking powder into the flour before mixing everything together. Continue mixing until no dry flour remains and the batter is smooth. Do not overmix the batter, as this can result in a denser loaf.",
+    "Pour the batter into the prepared loaf pan and spread it evenly. Bake for 30 minutes, then rotate the pan and bake for another 30 minutes. Check for doneness by inserting a toothpick into the center of the loaf. It should come out without any wet batter, and the crack on top should no longer look wet. If needed, continue baking for another 5–10 minutes. Depending on the oven and the moisture content of the zucchini, the loaf may take slightly longer to bake.",
+    "Let the loaf cool for at least 1 hour before removing it from the pan. Slice and serve once completely cooled."
+  ],
+  "notes": [
+    "Make sure the center of the loaf is fully baked before removing it from the oven. Zucchini adds a lot of moisture, so baking times can vary. Start checking the doneness after 45 minutes.",
+    "Store the loaf: in an airtight container for up to 2 day (on the counter) or up to 5 days (in the fridge)."
+  ],
+  "source": {
+    "name": "Red Currant Bakery",
+    "url": "https://redcurrantbakery.com/zucchini-lemon-loaf/"
+  }
+}
