@@ -1,0 +1,62 @@
+{
+  "title": "Parmesan Zucchini Fries",
+  "description": "A simple and delicious snack or side dish.",
+  "category": "other",
+  "date": "2025-07-07",
+  "makes": {
+    "count": 20,
+    "name": "fry",
+    "plural": "fries"
+  },
+  "time": {
+    "prep": 10,
+    "rest": 0,
+    "bake": 25
+  },
+  "ingredients": [
+    {
+      "title": "Zucchini fries",
+      "items": [
+        {
+          "name": "Zucchini",
+          "plural": "zucchini",
+          "count": 1
+        },
+        {
+          "name": "Whole milk",
+          "us": { "amount": 0.417, "unit": "cup" },
+          "metric": { "amount": 100, "unit": "ml" }
+        },
+        {
+          "name": "AP flour",
+          "us": { "amount": 1, "unit": "tbsp" },
+          "metric": { "amount": 8, "unit": "g" }
+        },
+        {
+          "name": "Breadcrumbs",
+          "us": { "amount": 5, "unit": "tbsp" },
+          "metric": { "amount": 35, "unit": "g" }
+        },
+        {
+          "name": "Grated Parmesan cheese",
+          "us": { "amount": 3, "unit": "tbsp" },
+          "metric": { "amount": 15, "unit": "g" }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F (175°C) and line a baking sheet with parchment paper.",
+    "Wash the zucchini and cut it into evenly sized sticks/fries. Pat them dry with a paper towel to help the coating stick.",
+    "In a small bowl, whisk together the milk and flour until smooth. In a separate bowl, mix together the breadcrumbs and grated Parmesan cheese.",
+    "Dip each zucchini stick into the milk mixture, allowing any excess to drip off. Then roll it in the breadcrumb mixture, gently pressing the coating onto all sides.",
+    "Arrange the zucchini sticks on the prepared baking sheet in a single layer, leaving a little space between each one so they can crisp up rather than steam.",
+    "Bake for 25 minutes, or until golden and crispy on the outside and tender on the inside. For more even browning, gently flip the fries halfway through baking.",
+    "Serve warm on their own or with your favorite dipping sauce."
+  ],
+  "notes": [
+    "For an extra crispy coating, use panko breadcrumbs.",
+    "Finely grated Parmesan sticks better to the zucchini than larger shreds.",
+    "These are best enjoyed fresh out of the oven."
+  ]
+}
