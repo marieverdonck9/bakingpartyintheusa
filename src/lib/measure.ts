@@ -47,7 +47,8 @@ const cupFractions = [0, 1 / 4, 1 / 3, 1 / 2, 2 / 3, 3 / 4];
 const teaspoonsPerTablespoon = 3;
 const tablespoonsPerCup = 16;
 const teaspoonsPerCup = teaspoonsPerTablespoon * tablespoonsPerCup;
-const roundingTolerance = 0.03;
+const cupTolerance = 0.03;
+const tablespoonTolerance = 1 / 16;
 
 function candidates(value: number, fractions: number[]): number[] {
   const whole = Math.floor(value);
@@ -75,41 +76,37 @@ function withUnit(value: number, unit: string): string {
   return `${formatFraction(value)} ${label}`;
 }
 
-function formatCompound(
-  value: number,
-  unit: string,
-  fractions: number[],
-  part: { unit: string; perWhole: number; stepsPerUnit: number },
-): string {
-  const rounded = nearest(value, fractions);
-  if (Math.abs(rounded - value) / value <= roundingTolerance) {
-    return withUnit(rounded, unit);
-  }
+function isClose(rounded: number, exact: number, tolerance: number): boolean {
+  return Math.abs(rounded - exact) / exact <= tolerance;
+}
+
+function formatCupsAndTablespoons(cups: number): string {
   const base = Math.max(
-    ...candidates(value, fractions).filter((option) => option <= value),
+    ...candidates(cups, cupFractions).filter((option) => option <= cups),
   );
-  const rest =
-    Math.round((value - base) * part.perWhole * part.stepsPerUnit) /
-    part.stepsPerUnit;
-  return rest === 0
-    ? withUnit(base, unit)
-    : `${withUnit(base, unit)} + ${withUnit(rest, part.unit)}`;
+  const tablespoons = Math.round((cups - base) * tablespoonsPerCup);
+  return tablespoons === 0
+    ? withUnit(base, "cup")
+    : `${withUnit(base, "cup")} + ${withUnit(tablespoons, "tbsp")}`;
 }
 
 function formatSpoonsAndCups(teaspoons: number): string {
-  if (teaspoons >= teaspoonsPerCup / 4) {
-    return formatCompound(teaspoons / teaspoonsPerCup, "cup", cupFractions, {
-      unit: "tbsp",
-      perWhole: tablespoonsPerCup,
-      stepsPerUnit: 2,
-    });
+  const cups = teaspoons / teaspoonsPerCup;
+  const roundedCups = nearest(cups, cupFractions);
+  if (isClose(roundedCups, cups, cupTolerance)) {
+    return withUnit(roundedCups, "cup");
   }
-  if (teaspoons >= teaspoonsPerTablespoon) {
-    return formatCompound(teaspoons / teaspoonsPerTablespoon, "tbsp", halves, {
-      unit: "tsp",
-      perWhole: teaspoonsPerTablespoon,
-      stepsPerUnit: 4,
-    });
+  if (cups > 1 / 2) return formatCupsAndTablespoons(cups);
+  const tablespoons = nearest(teaspoons / teaspoonsPerTablespoon, halves);
+  if (
+    teaspoons >= teaspoonsPerTablespoon &&
+    isClose(
+      tablespoons * teaspoonsPerTablespoon,
+      teaspoons,
+      tablespoonTolerance,
+    )
+  ) {
+    return withUnit(tablespoons, "tbsp");
   }
   return withUnit(nearest(teaspoons, eighths), "tsp");
 }
