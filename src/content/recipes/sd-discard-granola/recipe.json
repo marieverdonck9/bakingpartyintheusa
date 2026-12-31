@@ -1,0 +1,66 @@
+{
+  "title": "Sourdough Discard Granola",
+  "description": "Adapted from Amy Bakes Bread.",
+  "category": "other",
+  "date": "2025-02-07",
+  "makes": { "count": 4, "name": "cup", "plural": "cups" },
+  "time": { "prep": 10, "rest": 30, "bake": 25 },
+  "ingredients": [
+    {
+      "title": "Granola",
+      "items": [
+        {
+          "name": "Unsalted butter",
+          "us": { "amount": 8, "unit": "tbsp" },
+          "metric": { "amount": 113, "unit": "g" }
+        },
+        {
+          "name": "Sourdough discard",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 100, "unit": "g" }
+        },
+        {
+          "name": "Honey",
+          "us": { "amount": 0.25, "unit": "cup" },
+          "metric": { "amount": 85, "unit": "g" }
+        },
+        {
+          "name": "Salt",
+          "us": { "amount": 1, "unit": "tsp" },
+          "metric": { "amount": 7, "unit": "g" }
+        },
+        {
+          "name": "Rolled oats",
+          "us": { "amount": 3, "unit": "cup" },
+          "metric": { "amount": 300, "unit": "g" }
+        },
+        {
+          "name": "Chopped nuts",
+          "us": { "amount": 2, "unit": "cup" },
+          "metric": { "amount": 200, "unit": "g" }
+        },
+        {
+          "name": "Dried fruit",
+          "us": { "amount": 1, "unit": "cup" }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    "Melt the butter, either in a saucepan or in the microwave. Let it cool slightly.",
+    "Preheat the oven to 325°F (165°C) and line a large baking sheet with parchment paper.",
+    "Add the sourdough discard, honey and salt to the butter. Whisk until all the ingredients are well combined. Add the rolled oats and any chopped nuts and seeds of your choice. Mix until all the ingredients are evenly coated with the liquid mixture. It is important to coat the oats well to help them stick together during baking.",
+    "Transfer the mixture to the prepared baking sheet and spread it out in an even layer. Try not to spread the granola too thinly, as this can cause the edges to brown too quickly.",
+    "Bake for about 20 minutes. Remove the baking sheet from the oven and gently turn the granola using a spatula. Spread it back into an even layer and bake for another 5–10 minutes, or until the edges are golden brown and the granola begins to crisp up. If the granola still feels very soft, bake for another few minutes, keeping a close eye on it to prevent it from burning.",
+    "Let the granola cool completely on the baking sheet before touching it. The granola will continue to harden and become crunchier as it cools. Once completely cooled, add dried fruit and break the granola into clusters of desired size. It is crucial to let it completely cool before transferring to a container, otherwise the granola will become soft again."
+  ],
+  "notes": [
+    "Mix-ins: options include chopped almonds, pecans, walnuts, hazelnuts, pumpkin seeds, sunflower seeds. After baking the granola, you can also add shredded coconut, dried cranberries, raisins.",
+    "The granola will become significantly crunchier as it cools. If it is still too soft once completely cooled, you can return it to the oven for a few more minutes.",
+    "Store the granola in an airtight container at room temperature."
+  ],
+  "source": {
+    "name": "Amy Bakes Bread",
+    "url": "https://amybakesbread.com/easy-sourdough-discard-granola/"
+  }
+}
