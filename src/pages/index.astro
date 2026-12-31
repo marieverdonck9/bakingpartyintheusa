@@ -13,7 +13,10 @@ const categories = uniqueCategories(recipes.map(({ data }) => data.category));
 
 <Page headerLogo={false}>
   <div class="hero">
-    <h1>{site.tagline}</h1>
+    <div>
+      <h1>{site.tagline}</h1>
+      <p class="intro">{site.intro}</p>
+    </div>
     <div class="badge">
       <Logo
         alt={`${site.title} logo`}
@@ -50,6 +53,12 @@ const categories = uniqueCategories(recipes.map(({ data }) => data.category));
     font-size: clamp(2.25rem, 6vw, 4rem);
     letter-spacing: -0.02em;
     line-height: 1.05;
+  }
+
+  .intro {
+    max-width: 60ch;
+    margin-top: 24px;
+    color: var(--muted);
   }
 
   .grid {

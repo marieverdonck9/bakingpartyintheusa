@@ -71,7 +71,7 @@ src/content/recipes/apple-pie/
 
 ## Edit the site text
 
-Change `src/content/site/site.json`. It holds the title, tagline, Instagram handle, contact email, and GoatCounter code.
+Change `src/content/site/site.json`. It holds the title, tagline, intro, Instagram handle, contact email, and GoatCounter code.
 
 Visitor numbers are at [bakingpartyintheusa.goatcounter.com](https://bakingpartyintheusa.goatcounter.com). Local visits are not counted.
 

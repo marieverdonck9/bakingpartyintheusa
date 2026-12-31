@@ -38,6 +38,7 @@ const ingredientGroup = z.strictObject({
 export const siteSchema = z.strictObject({
   title: text,
   tagline: text,
+  intro: text,
   description: text,
   instagram: text
     .regex(/^[\w.]+$/, "Use the handle only, without @ or a link")
