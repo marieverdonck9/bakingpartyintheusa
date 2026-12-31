@@ -1,6 +1,6 @@
 {
   "title": "Oreo Ice Cream",
-  "description": "Requires an ince cream maker.",
+  "description": "Requires an ice cream maker.",
   "category": "ice cream",
   "date": "2026-12-31",
   "makes": { "count": 1, "name": "quart", "plural": "quarts" },
