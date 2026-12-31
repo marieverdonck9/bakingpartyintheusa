@@ -38,13 +38,19 @@ Recipe website built with Astro, TypeScript, and plain CSS.
 }
 ```
 
-Only `title`, `description`, `category`, and `date` are always required. Add `steps`, a `source`, or both. If the description contains the `source` name, that name becomes the link. Times are in minutes. Any `category` text works, and the site filter lists every category in use. Check the spelling, because a typo creates a new category.
+Only `title`, `description`, `category`, and `date` are always required. Add `steps`, a `source`, or both. If the description contains the `source` name, that name becomes the link. Times are in minutes, and `0` hides a time. Any `category` text works, and the site filter lists every category in use. Check the spelling, because a typo creates a new category.
 
 Ingredient amounts are numbers so visitors can change the servings and units.
 
 - Use `count` for whole things such as eggs.
 - Use `us` with `tsp`, `tbsp`, `cup`, `oz`, or `lb`, and `metric` with `g` or `ml`. With only one of them, both views show it.
 - Write a third of a cup as `0.333` and two thirds as `0.667`.
+
+## Fix a failed recipe
+
+Every push tidies the recipes first. Indentation and extra commas are repaired and saved automatically, so pull before editing locally.
+
+If a push still fails, open the failed run in the **Actions** tab. The error names the file, the line or field, and what to fix. The live site keeps its last working version until then.
 
 ## Add photos
 
@@ -73,11 +79,12 @@ Visitor numbers are at [bakingpartyintheusa.goatcounter.com](https://bakingparty
 
 Requires [Bun](https://bun.sh).
 
-| Command         | Purpose                         |
-| --------------- | ------------------------------- |
-| `bun install`   | Install dependencies            |
-| `bun run dev`   | Start the local site            |
-| `bun run check` | Run lint, types, tests, a build |
+| Command           | Purpose                         |
+| ----------------- | ------------------------------- |
+| `bun install`     | Install dependencies            |
+| `bun run dev`     | Start the local site            |
+| `bun run recipes` | Tidy and check the recipes      |
+| `bun run check`   | Run lint, types, tests, a build |
 
 ## Deploy
 

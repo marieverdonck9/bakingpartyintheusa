@@ -1,9 +1,9 @@
 import { z } from "astro/zod";
 import { maxYield, metricUnits, usUnits } from "./measure";
 
-const text = z.string().trim().min(1);
+const text = z.string().trim().min(1, "This is empty. Add some text.");
 const webUrl = z.url({ protocol: /^https?$/ });
-const minutes = z.number().int().positive();
+const minutes = z.number().int().nonnegative();
 
 const ingredient = z
   .strictObject({

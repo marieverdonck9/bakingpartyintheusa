@@ -25,6 +25,10 @@ describe("recipeSchema", () => {
     expect(category).toBe("buns");
   });
 
+  test("accepts a time of zero", () => {
+    expect(accepts({ time: { prep: 5, bake: 0 } })).toBe(true);
+  });
+
   test.each([
     ["no steps or source", { steps: [] }],
     ["an empty title", { title: " " }],
