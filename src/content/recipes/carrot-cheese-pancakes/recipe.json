@@ -2,7 +2,7 @@
   "title": "Carrot & Cheese Pancakes",
   "description": "Simple, savory pancakes made with steamed carrots, eggs, flour, and plenty of shredded cheese. An easy way to use up leftover carrots and cheese!",
   "category": "other",
-  "date": "2026-12-31",
+  "date": "2025-06-07",
   "makes": { "count": 8, "name": "pancake", "plural": "pancakes" },
   "time": { "prep": 10, "rest": 0, "bake": 15 },
   "ingredients": [
