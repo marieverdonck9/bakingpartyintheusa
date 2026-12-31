@@ -1,0 +1,99 @@
+{
+  "title": "Cheese Sourdough Discard Scones",
+  "description": "Adapted from Amy Bakes Bread.",
+  "category": "scones",
+  "date": "2025-05-31",
+  "makes": { "count": 8, "name": "scone", "plural": "scones" },
+  "time": { "prep": 20, "rest": 5, "bake": 15 },
+  "ingredients": [
+    {
+      "title": "Scones",
+      "items": [
+        {
+          "name": "AP flour",
+          "us": { "amount": 2.5, "unit": "cup" },
+          "metric": { "amount": 370, "unit": "g" }
+        },
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 1, "unit": "tbsp" },
+          "metric": { "amount": 15, "unit": "g" }
+        },
+        {
+          "name": "Salt",
+          "us": { "amount": 1, "unit": "tsp" },
+          "metric": { "amount": 7, "unit": "g" }
+        },
+        {
+          "name": "Baking powder",
+          "us": { "amount": 1, "unit": "tbsp" },
+          "metric": { "amount": 15, "unit": "g" }
+        },
+        {
+          "name": "Garlic powder",
+          "us": { "amount": 1, "unit": "tsp" },
+          "metric": { "amount": 3, "unit": "g" }
+        },
+        {
+          "name": "Black pepper",
+          "us": { "amount": 0.5, "unit": "tsp" },
+          "metric": { "amount": 1.5, "unit": "g" }
+        },
+        {
+          "name": "Unsalted butter - cold!",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 113, "unit": "g" }
+        },
+        {
+          "name": "Grated parmesan cheese",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 120, "unit": "g" }
+        },
+        {
+          "name": "Sourdough discard - cold!",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 125, "unit": "g" }
+        },
+        {
+          "name": "Heavy cream - cold!",
+          "us": { "amount": 0.25, "unit": "cup" },
+          "metric": { "amount": 60, "unit": "ml" }
+        },
+        {
+          "name": "Whole milk - cold!",
+          "us": { "amount": 2, "unit": "tbsp" },
+          "metric": { "amount": 40, "unit": "ml" }
+        },
+        {
+          "name": "Egg",
+          "plural": "Eggs",
+          "count": 2
+        }
+      ]
+    }
+  ],
+      "steps": [
+    "Preheat the oven to 400°F (200°C) and line a baking sheet with parchment paper.",
+    "In a large bowl, combine the flour, granulated sugar, salt, baking powder, garlic powder, and black pepper.",
+    "Cut the butter in small cubes (as small as you can). Make sure your butter stays very cold at all times. You can put it back into the refrigerator for 5-10 minutes after cutting if needed. Using your fingertips, gently press down the butter cubes in the flour.  It is important to keep the butter cold and leave small pieces throughout the dough, as these will help create flaky layers during baking.",
+    "Add the grated cheese and mix into the dough very briefly. Set aside while preparing the wet ingredients.",
+    "In a separate bowl, combine the cold sourdough discard, heavy cream, milk, and eggs. Whisk until the mixture is smooth. Make sure all these ingredients come straight from the refrigerator and are cold. This'll help the scones keep their shape.",
+    "Pour the wet ingredients over the dry ingredients and gently mix using a fork or spatula until the flour is moistened and the dough starts to come together. If there is still a lot of dry flour at the bottom of the bowl, add a little extra heavy cream, about 1 teaspoon at a time. Gently knead the dough once or twice until it comes together. The dough should not be smooth. Do not overmix or overknead the dough! It should just come together.",
+    "Lightly flour a surface. Gently press the dough into a circular disc approximately 8–10 inches (20–25 cm) in diameter and 1 inch (2.5 cm) thick. Using a sharp knife or bench scraper, cut the disc into 8 equal triangular portions. Place the scones on the baking sheet, leaving enough space between them to allow for spreading and even baking.",
+    "If your kitchen or dough is quite warm, we'd recommend putting the scones in the refrigerator for 10 minutes before baking.",
+    "Bake for 14–16 minutes, or until the scones are baked through. To make sure the bottom of the scones does not brown too quickly, place the oven rack a little higher.",
+    "Let the scones cool on the baking sheet for about 5 minutes before serving. These scones are best served warm."
+  ],
+    "notes": [
+    "It is important to keep the butter, sourdough discard, milk, and heavy cream cold. The small pieces of butter melt during baking and create steam pockets, which help produce light and flaky scones.",
+
+    "You can also use cheddar or Gruyère cheese - Whatever you like.",
+
+    "Storage: in an airtight container for up to 5 days (on the counter). Reheat in the oven at 350°F (175°C) for 5–10 minutes, or until warmed through. We also love freezing these scones. Thaw on the counter and reheat in the over before serving."
+
+  ],
+  "source": {
+    "name": "Amy Bakes Bread",
+    "url": "https://amybakesbread.com/ham-and-cheese-sourdough-scones/"
+  }
+}
