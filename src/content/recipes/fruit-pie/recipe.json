@@ -4,7 +4,7 @@
   "category": "pie",
   "date": "2026-12-25",
   "makes": { "count": 1, "name": "pie", "plural": "pies" },
-  "time": { "prep": 25, "rest": 4, "bake": 25 },
+  "time": { "prep": 25, "rest": 240, "bake": 25 },
   "ingredients": [
     {
       "title": "Pie Crust",

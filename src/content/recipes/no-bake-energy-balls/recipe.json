@@ -3,7 +3,7 @@
   "description": "Quick and easy snack.",
   "category": "other",
   "date": "2025-02-09",
-  "makes": { "count": 1, "name": "pie", "plural": "pies" },
+  "makes": { "count": 20, "name": "ball", "plural": "balls" },
   "time": { "prep": 5, "rest": 60 },
   "ingredients": [
     {
@@ -41,5 +41,8 @@
     "In a large bowl, combine all ingredients. Form into balls using hands.",
     "Freeze until set (about 1 hour)."
   ],
-  "notes": ["Store the energy balls: in the fridge (airtight container)."]
+  "notes": [
+    "Makes 20 to 25 balls, depending on their size.",
+    "Store the energy balls: in the fridge (airtight container)."
+  ]
 }
