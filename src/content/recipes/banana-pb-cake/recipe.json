@@ -1,6 +1,6 @@
 {
   "title": "Banana Chocolate Chip Cake with Peanut Butter Frosting",
-  "description": "A moist banana cake packed with miniature chocolate chips, layered with a rich and creamy peanut butter frosting and topped with Reese's Peanut Butter Cups.",
+  "description": "A moist banana cake packed with chocolate chips, layered with a rich and creamy peanut butter frosting and topped with Reese's Peanut Butter Cups.",
   "category": "cakes",
   "date": "2026-10-05",
   "makes": {
@@ -83,7 +83,7 @@
       "title": "Peanut Butter Frosting",
       "items": [
         {
-          "name": "Creamy peanut butter",
+          "name": "Creamy Peanut Butter",
           "us": { "amount": 1, "unit": "cup" },
           "metric": { "amount": 250, "unit": "g" }
         },
