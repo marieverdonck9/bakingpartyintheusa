@@ -1,0 +1,143 @@
+{
+  "title": "Banana Chocolate Chip Cake with Peanut Butter Frosting",
+  "description": "A moist banana cake packed with miniature chocolate chips, layered with a rich and creamy peanut butter frosting and topped with Reese's Peanut Butter Cups.",
+  "category": "cakes",
+  "date": "2026-10-05",
+  "makes": {
+    "count": 1,
+    "name": "cake",
+    "plural": "cake"
+  },
+  "time": {
+    "prep": 25,
+    "rest": 30,
+    "bake": 60
+  },
+  "ingredients": [
+    {
+      "title": "Cake",
+      "items": [
+        {
+          "name": "AP flour",
+          "us": { "amount": 2.5, "unit": "cups" },
+          "metric": { "amount": 317, "unit": "g" }
+        },
+        {
+          "name": "Baking powder",
+          "us": { "amount": 1.5, "unit": "tsp" },
+          "metric": { "amount": 1.5, "unit": "tsp" }
+        },
+        {
+          "name": "Ground cinnamon",
+          "us": { "amount": 1.5, "unit": "tsp" },
+          "metric": { "amount": 1.5, "unit": "tsp" }
+        },
+        {
+          "name": "Baking soda",
+          "us": { "amount": 0.75, "unit": "tsp" },
+          "metric": { "amount": 0.75, "unit": "tsp" }
+        },
+        {
+          "name": "Salt",
+          "us": { "amount": 0.5, "unit": "tsp" },
+          "metric": { "amount": 0.5, "unit": "tsp" }
+        },
+        {
+          "name": "Unsalted butter - Room temperature",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 227, "unit": "g" }
+        },
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 200, "unit": "g" }
+        },
+        {
+          "name": "Light brown sugar",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 100, "unit": "g" }
+        },
+        {
+          "name": "Vanilla extract",
+          "us": { "amount": 1, "unit": "tsp" },
+          "metric": { "amount": 1, "unit": "tsp" }
+        },
+        {
+          "name": "Eggs - Room temperature",
+          "plural": "Eggs",
+          "count": 2
+        },
+        {
+          "name": "Whole Milk Yoghurt",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 113, "unit": "g" }
+        },
+        {
+          "name": "Overripe bananas",
+          "plural": "Overripe bananas",
+          "count": 4
+        },
+        {
+          "name": "Chocolate chips",
+          "us": { "amount": 1.25, "unit": "cups" },
+          "metric": { "amount": 220, "unit": "g" }
+        }
+      ]
+    },
+    {
+      "title": "Peanut Butter Frosting",
+      "items": [
+        {
+          "name": "Creamy peanut butter",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 250, "unit": "g" }
+        },
+        {
+          "name": "Unsalted butter",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 113, "unit": "g" }
+        },
+        {
+          "name": "Powdered sugar",
+          "us": { "amount": 3, "unit": "cups" },
+          "metric": { "amount": 360, "unit": "g" }
+        },
+        {
+          "name": "Heavy cream",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 120, "unit": "ml" }
+        }
+      ]
+    },
+    {
+      "title": "Topping",
+      "items": [
+        {
+          "name": "Peanut Butter Cups",
+          "us": { "amount": 1, "unit": "as desired" },
+          "metric": { "amount": 1, "unit": "as desired" }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F (175°C). You'll need a deep 9-inch cake pan. We used a silicone one. If you don't have a nonstick pan, coat it with butter and flour. Tap out the excess flour. You can also line the bottom with parchment paper to make removing the cakes easier.",
+    "In a medium bowl, mix together the flour, ground cinnamon, baking powder, baking soda, and salt. Set aside.",
+    "Beat the room-temperature butter, granulated sugar, and brown sugar on medium-high speed for about 3 minutes, until light and fluffy.",
+    "Mix in the vanilla extract, and add the eggs one at a time.",
+    "Add half of the dry ingredients, followed by the yoghurt and mashed bananas. Mix until just combined, then add the remaining dry ingredients. Gently fold in the chocolate chips. Do not overmix.",
+    "Put the batter in the prepared cake pans and smooth the tops. Bake for 55-65 minutes, or until the cakes are golden brown, and a toothpick inserted into the center comes out clean.",
+    "Let the cakes cool in the pans for 15 minutes before carefully turning it out onto wire racks. Allow to cool completely.",
+    "While the cake cools, place the peanut butter and room-temperature butter in a large mixing bowl. Beat until smooth and creamy.",
+    "Gradually add the powdered sugar, beating well after each addition until fully incorporated.",
+    "Slowly add the heavy cream, a little at a time, until the frosting reaches a smooth, spreadable consistency. You may not need to add all of the heavy cream.",
+    "Once the cake is completely chilled, spread an even layer of peanut butter frosting over the top.",
+    "Decorate the cake. You can use Peanut Butter Cups and arrange them over the top of the cake. Refrigerate until ready to serve."
+  ],
+  "notes": [
+    "Use very ripe bananas with plenty of brown spots for the best flavor and moisture.",
+    "You can also use a larger cake pan. The larger the pan, the shorter the bake time. Regularly check the cake while baking.",
+    "Add the heavy cream gradually. You may need less than the full half cup depending on the consistency of your peanut butter and frosting. We used creamy Skippy peanut butter.",
+    "Store the pie: up to 5 days in the fridge (covered)."
+  ]
+}
