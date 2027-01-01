@@ -19,28 +19,24 @@
       "items": [
         {
           "name": "AP flour",
-          "us": { "amount": 2.5, "unit": "cups" },
+          "us": { "amount": 2.5, "unit": "cup" },
           "metric": { "amount": 317, "unit": "g" }
         },
         {
           "name": "Baking powder",
-          "us": { "amount": 1.5, "unit": "tsp" },
-          "metric": { "amount": 1.5, "unit": "tsp" }
+          "us": { "amount": 1.5, "unit": "tsp" }
         },
         {
           "name": "Ground cinnamon",
-          "us": { "amount": 1.5, "unit": "tsp" },
-          "metric": { "amount": 1.5, "unit": "tsp" }
+          "us": { "amount": 1.5, "unit": "tsp" }
         },
         {
           "name": "Baking soda",
-          "us": { "amount": 0.75, "unit": "tsp" },
-          "metric": { "amount": 0.75, "unit": "tsp" }
+          "us": { "amount": 0.75, "unit": "tsp" }
         },
         {
           "name": "Salt",
-          "us": { "amount": 0.5, "unit": "tsp" },
-          "metric": { "amount": 0.5, "unit": "tsp" }
+          "us": { "amount": 0.5, "unit": "tsp" }
         },
         {
           "name": "Unsalted butter - Room temperature",
@@ -59,8 +55,7 @@
         },
         {
           "name": "Vanilla extract",
-          "us": { "amount": 1, "unit": "tsp" },
-          "metric": { "amount": 1, "unit": "tsp" }
+          "us": { "amount": 1, "unit": "tsp" }
         },
         {
           "name": "Eggs - Room temperature",
@@ -79,7 +74,7 @@
         },
         {
           "name": "Chocolate chips",
-          "us": { "amount": 1.25, "unit": "cups" },
+          "us": { "amount": 1.25, "unit": "cup" },
           "metric": { "amount": 220, "unit": "g" }
         }
       ]
@@ -99,7 +94,7 @@
         },
         {
           "name": "Powdered sugar",
-          "us": { "amount": 3, "unit": "cups" },
+          "us": { "amount": 3, "unit": "cup" },
           "metric": { "amount": 360, "unit": "g" }
         },
         {
@@ -113,9 +108,7 @@
       "title": "Topping",
       "items": [
         {
-          "name": "Peanut Butter Cups",
-          "us": { "amount": 1, "unit": "as desired" },
-          "metric": { "amount": 1, "unit": "as desired" }
+          "name": "Peanut Butter Cups (as desired)"
         }
       ]
     }
