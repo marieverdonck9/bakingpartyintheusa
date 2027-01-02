@@ -1,0 +1,68 @@
+{
+  "title": "Clafoutis",
+  "description": "A French dessert with fruit baked in a lightly sweetened, custard-like batter. Delicious served warm or cold.",
+  "category": "other",
+  "date": "2025-04-22",
+  "makes": {
+    "count": 6,
+    "name": "serving",
+    "plural": "servings"
+  },
+  "time": {
+    "prep": 10,
+    "rest": 0,
+    "bake": 40
+  },
+  "ingredients": [
+    {
+      "title": "Clafoutis",
+      "items": [
+        {
+          "name": "Unsalted butter - melted",
+          "us": { "amount": 2.833, "unit": "tbsp" },
+          "metric": { "amount": 40, "unit": "g" }
+        },
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 100, "unit": "g" }
+        },
+        {
+          "name": "AP flour",
+          "us": { "amount": 0.75, "unit": "cup" },
+          "metric": { "amount": 100, "unit": "g" }
+        },
+        {
+          "name": "Fruit",
+          "us": { "amount": 3.5, "unit": "cup" }
+        },
+        {
+          "name": "Eggs",
+          "plural": "Eggs",
+          "count": 4
+        },
+        {
+          "name": "Whole milk",
+          "us": { "amount": 1, "unit": "cup" },
+          "metric": { "amount": 250, "unit": "ml" }
+        },
+        {
+          "name": "Vanilla extract",
+          "us": { "amount": 2, "unit": "tsp" }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F (180°C). Lightly butter a baking dish (round or rectangular).",
+    "In a large mixing bowl, whisk together the eggs and granulated sugar until combined. Add the melted butter, followed by the flour. Mix until smooth. Gradually pour in the milk, whisking until you have a thin, lump-free batter.",
+    "Scatter the fruit evenly in the baking dish. Pour the batter over the top.",
+    "Bake for approximately 40 minutes, until the clafoutis is set and lightly golden around the edges.",
+    "Remove the clafoutis from the oven. Let cool slightly. Sprinkle powdered sugar over the top and serve warm or cold."
+  ],
+  "notes": [
+    "The clafoutis will puff up as it bakes and settle as it cools. This is completely normal.",
+    "You can use different types of fruit. We love this recipe wih cherries, blueberries, raspberries, apples, pears, peaches. You can also combine different fruits such as peaches and blueberries or mixed berries.", 
+    "Store up to 4 days in the fridge in an airtight container."
+  ]
+}
