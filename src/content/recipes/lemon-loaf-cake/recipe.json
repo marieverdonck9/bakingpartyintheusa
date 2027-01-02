@@ -1,58 +1,102 @@
 {
-  "title": "Lemon loaf cake",
-  "description": "A bright, tender loaf with a sharp lemon glaze.",
+  "title": "Lemon Poppy Seed Loaf",
+  "description": "Inspired by Ricardo Cuisine.",
   "category": "cakes",
-  "date": "2026-12-05",
-  "makes": { "count": 10, "name": "slice", "plural": "slices" },
-  "time": { "prep": 20, "bake": 50 },
+  "date": "2025-08-16",
+  "makes": {
+    "count": 1,
+    "name": "loaf",
+    "plural": "loaves"
+  },
+  "time": {
+    "prep": 20,
+    "rest": 0,
+    "bake": 60
+  },
   "ingredients": [
     {
-      "title": "Cake",
+      "title": "Lemon Poppy Seed Loaf",
       "items": [
         {
-          "name": "all-purpose flour",
-          "us": { "amount": 1.5, "unit": "cup" },
-          "metric": { "amount": 190, "unit": "g" }
-        },
-        { "name": "baking powder", "us": { "amount": 2, "unit": "tsp" } },
-        { "name": "fine salt", "us": { "amount": 0.5, "unit": "tsp" } },
-        {
-          "name": "granulated sugar",
-          "us": { "amount": 1, "unit": "cup" },
-          "metric": { "amount": 200, "unit": "g" }
-        },
-        { "name": "lemon, zested", "plural": "lemons, zested", "count": 2 },
-        { "name": "lemon juice", "us": { "amount": 2, "unit": "tbsp" } },
-        { "name": "large egg", "plural": "large eggs", "count": 3 },
-        {
-          "name": "plain whole-milk yogurt",
-          "us": { "amount": 1, "unit": "cup" },
-          "metric": { "amount": 240, "unit": "g" }
+          "name": "AP flour",
+          "us": { "amount": 1.75, "unit": "cup" },
+          "metric": { "amount": 265, "unit": "g" }
         },
         {
-          "name": "neutral oil",
+          "name": "Poppy seeds",
+          "us": { "amount": 1, "unit": "tbsp" },
+          "metric": { "amount": 1, "unit": "tbsp" }
+        },
+        {
+          "name": "Baking powder",
+          "us": { "amount": 2, "unit": "tsp" },
+          "metric": { "amount": 2, "unit": "tsp" }
+        },
+        {
+          "name": "Unsalted butter - Room temperature",
           "us": { "amount": 0.5, "unit": "cup" },
-          "metric": { "amount": 120, "unit": "ml" }
+          "metric": { "amount": 115, "unit": "g" }
+        },
+        {
+          "name": "Granulated sugar",
+          "us": { "amount": 1.25, "unit": "cup" },
+          "metric": { "amount": 265, "unit": "g" }
+        },
+         {
+          "name": "Lemon zest - from 3 lemons",
+          "plural": "Lemon zest",
+          "count": 3
+        },
+        {
+          "name": "Eggs",
+          "plural": "Eggs",
+          "count": 3
+        },
+        {
+          "name": "Fresh lemon juice",
+          "us": { "amount": 0.5, "unit": "cup" },
+          "metric": { "amount": 125, "unit": "ml" }
+        },
+        {
+          "name": "Whole Milk",
+          "us": { "amount": 0.25, "unit": "cup" },
+          "metric": { "amount": 60, "unit": "ml" }
         }
       ]
     },
     {
-      "title": "Glaze",
+      "title": "Lemon Glaze",
       "items": [
         {
-          "name": "powdered sugar",
+          "name": "Powdered sugar",
           "us": { "amount": 1, "unit": "cup" },
-          "metric": { "amount": 120, "unit": "g" }
+          "metric": { "amount": 130, "unit": "g" }
         },
-        { "name": "lemon juice", "us": { "amount": 2, "unit": "tbsp" } }
+        {
+          "name": "Fresh lemon juice",
+          "us": { "amount": 2, "unit": "tbsp" },
+          "metric": { "amount": 30, "unit": "ml" }
+        }
       ]
     }
   ],
   "steps": [
-    "Heat the oven to 350°F (175°C). Line a 9 by 5 inch (23 by 13 cm) loaf pan with parchment paper.",
-    "Rub the lemon zest into the sugar until fragrant. Whisk in the eggs, yogurt, lemon juice, and oil.",
-    "Fold in the flour, baking powder, and salt until smooth.",
-    "Bake for 50 to 55 minutes, until a skewer comes out clean. Cool completely.",
-    "Whisk the glaze and pour it over the cooled cake. Let it set before slicing."
-  ]
+    "Prepare the oven and loaf pan: With the oven rack in the middle position, preheat the oven to 350°F (180°C). Butter a 4 x 10-inch (10 x 25 cm) loaf pan with a capacity of approximately 1.5 litres. Line the pan with parchment paper, leaving some overhang on two opposite sides to make removing the loaf easier.",
+    "Mix the dry ingredients: In a medium bowl, whisk together the flour, poppy seeds, and baking powder until evenly combined. Set aside.",
+    "Cream the butter and sugar: In a separate large mixing bowl, beat the softened butter, granulated sugar, and finely grated lemon zest with an electric mixer until light and creamy.",
+    "Add the eggs: Add the eggs one at a time, beating well after each addition until the mixture is smooth and fully combined.",
+    "Finish the batter: Gradually add the dry ingredients, alternating with the lemon juice and milk. Begin and end with the dry ingredients, mixing gently after each addition until just combined. Avoid overmixing to keep the loaf tender.",
+    "Bake the loaf: Spoon the batter into the prepared loaf pan and spread it evenly. Bake for approximately 1 hour, or until a toothpick inserted into the centre comes out clean or with a few moist crumbs.",
+    "Cool the loaf: Let the loaf cool completely in the pan or on a wire rack before carefully lifting it out using the parchment paper overhang. Allow it to cool fully before glazing.",
+    "Prepare the glaze: In a small bowl, whisk together the powdered sugar and lemon juice until smooth. Add a little extra lemon juice if needed to reach a consistency that can be easily drizzled over the loaf.",
+    "Glaze the loaf: Transfer the cooled lemon poppy seed loaf to a serving platter. Drizzle the lemon glaze evenly over the top and let it set before slicing."
+  ],
+  "notes": [
+    "The loaf has to be completely cool before glazing. If not, the glaze will run off.",
+    "Store at room temperature for up to 5 days".
+  ],
+  "source": {
+    "name": "Ricardo Cuisine",
+    "url": "https://www.ricardocuisine.com/en/recipes/7866-lemon-poppy-seed-loaf-the-best"
+  }
 }
