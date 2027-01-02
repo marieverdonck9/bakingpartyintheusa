@@ -24,13 +24,11 @@
         },
         {
           "name": "Poppy seeds",
-          "us": { "amount": 1, "unit": "tbsp" },
-          "metric": { "amount": 1, "unit": "tbsp" }
+          "us": { "amount": 1, "unit": "tbsp" }
         },
         {
           "name": "Baking powder",
-          "us": { "amount": 2, "unit": "tsp" },
-          "metric": { "amount": 2, "unit": "tsp" }
+          "us": { "amount": 2, "unit": "tsp" }
         },
         {
           "name": "Unsalted butter - Room temperature",
@@ -42,7 +40,7 @@
           "us": { "amount": 1.25, "unit": "cup" },
           "metric": { "amount": 265, "unit": "g" }
         },
-         {
+        {
           "name": "Lemon zest - from 3 lemons",
           "plural": "Lemon zest",
           "count": 3
@@ -93,7 +91,7 @@
   ],
   "notes": [
     "The loaf has to be completely cool before glazing. If not, the glaze will run off.",
-    "Store at room temperature for up to 5 days".
+    "Store at room temperature for up to 5 days."
   ],
   "source": {
     "name": "Ricardo Cuisine",
